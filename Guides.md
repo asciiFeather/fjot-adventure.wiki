@@ -1,0 +1,1 @@
+Currently, there are no playable directions wherein you can use a guide.
