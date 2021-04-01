@@ -1,2 +1,2 @@
-# Information
-This folder stores all the information of the game, the bosses and their information, the weapons of the game and their information and so on.
+# Info
+This wiki stores all of the resources and data of the game libraries.
